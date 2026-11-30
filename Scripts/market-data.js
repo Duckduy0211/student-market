@@ -1,4 +1,5 @@
 'use strict';
+
 const marketZones = [
   {
     id: 'do-cu', name: 'Đồ second hand', short: 'Đồ second hand', mark: 'ĐỒ CŨ',
@@ -34,4 +35,5 @@ const marketZones = [
     filterLabel: 'Cách tính lương', priceLabel: 'Mức lương', color: 'blue',
   },
 ];
+
 if (typeof module !== 'undefined') module.exports = { marketZones };
