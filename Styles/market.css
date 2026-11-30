@@ -156,6 +156,8 @@ h1, h2, h3, p { margin: 0; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; }
 .tags span { background: var(--soft); border-radius: 20px; padding: 5px 10px; font-size: 11px; }
 .detail-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.back-to-results { margin-bottom: 18px; }
+.buyer-saved .section-heading p { margin-top: 6px; color: var(--muted); }
 .detail-description { margin-top: 36px; border-top: 1px solid var(--line); padding-top: 28px; max-width: 80ch; }
 .detail-description h2 { font-size: 22px; font-weight: 600; margin-bottom: 9px; }
 .detail-description p, .message-preview { white-space: pre-line; overflow-wrap: anywhere; }
@@ -165,6 +167,9 @@ h1, h2, h3, p { margin: 0; }
 .post-form { display: grid; gap: 20px; }
 .form-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .post-form > .button { justify-self: start; }
+.draft-note { color: var(--muted); }
+#post-error:empty, #photo-errors:empty { display: none; }
+#photo-errors { white-space: pre-line; overflow-wrap: anywhere; }
 .form-error { color: #ae143f; font-size: 13px; }
 .delete-link { border: 0; font-size: 12px; padding: 10px 0; text-decoration: underline; cursor: pointer; }
 .about-lead { max-width: 50ch; font-size: 20px; margin-bottom: 38px; color: var(--muted); }
@@ -203,6 +208,12 @@ dialog::backdrop { background: #1c211b88; }
 .account-menu-row { display: flex; gap: 10px; align-items: center; width: 100%; min-height: 44px; text-align: left; padding: 8px 9px; border: 0; border-radius: 5px; font-size: 14px; }
 .account-menu-row:hover { background: var(--hero-paper); color: var(--wine); }
 .account-menu-row svg { color: var(--wine); }
+.report-form, .admin-report-list { display: grid; gap: 12px; }
+.report-form .form-error:empty { display: none; }
+.admin-report { display: grid; gap: 6px; padding-block: 10px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.admin-report summary { cursor: pointer; }
+.admin-report details p { white-space: pre-wrap; }
+.report-audit { padding-left: 20px; margin: 0; color: var(--muted); font-size: 12px; }
 .account-menu-row small { margin-left: auto; padding-inline: 8px; border-radius: 12px; color: var(--wine); background: var(--hero-paper); }
 #account-toggle[aria-expanded="true"] { color: var(--wine); background: var(--hero-paper); border-radius: 50%; }
 .dialog-menu { display: grid; gap: 2px; margin-bottom: 16px; }
@@ -219,7 +230,7 @@ dialog::backdrop { background: #1c211b88; }
   .wrap { width: calc(100% - 48px); }
   .header-inner { gap: 20px; flex-wrap: wrap; padding-block: 12px; }
   .zone-nav { gap: 18px; }
-  .header-search { display: none; }
+  .header-search { order: 3; margin-left: 0; flex: 0 0 100%; max-width: none; }
   .tools { margin-left: auto; }
   .mobile-menu { display: inline-grid; }
   .zone-card { padding: 18px; }
@@ -235,7 +246,7 @@ dialog::backdrop { background: #1c211b88; }
   .tools .button { min-height: 40px; padding-inline: 10px; font-size: 11px; }
   .tools .icon { width: 36px; }
   .zone-nav { order: 2; width: 100%; gap: 0; justify-content: space-between; overflow-x: auto; }
-  .zone-nav a { font-size: 11px; padding: 15px 3px; min-height: 48px; }
+  .zone-nav a { font-size: 12px; padding: 15px 3px; min-height: 48px; }
   .zone-nav a::after { bottom: 0; }
   .section { margin-block: 40px; }
   .section-heading { align-items: start; }
@@ -245,8 +256,8 @@ dialog::backdrop { background: #1c211b88; }
   .zone-grid { gap: 10px; }
   .zone-card { padding: 16px 13px; min-height: 245px; }
   .zone-card h3 { font-size: 20px; margin-top: 20px; }
-  .zone-card p { font-size: 11px; }
-  .zone-link { font-size: 11px; }
+  .zone-card p { font-size: 12px; }
+  .zone-link { font-size: 12px; }
   .listing-card h3 { font-size: 14px; }
   .price { font-size: 16px; }
   .card-category { font-size: 9px; }
@@ -281,6 +292,7 @@ dialog::backdrop { background: #1c211b88; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
+
 .market-hero {
   position: relative;
   isolation: isolate;
@@ -347,6 +359,11 @@ dialog::backdrop { background: #1c211b88; }
 .detail-copy .stock-count { margin-block: 10px; }
 .detail-copy .sold-out { display: inline-block; padding: 4px 8px; }
 .listing-tools { display: flex; flex-wrap: wrap; gap: 0 12px; margin-top: 6px; }
+.seller-filters { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 210px); gap: 12px; margin-bottom: 14px; }
+.seller-count { margin-bottom: 12px; color: var(--muted); font-size: 13px; }
+@media (max-width: 540px) {
+  .seller-filters { grid-template-columns: 1fr; }
+}
 #stock-form { display: grid; gap: 12px; }
 #stock-form .form-error:empty { position: absolute; }
 .zone-categories { padding-block: 28px 23px; border-bottom: 1px solid var(--line); }
@@ -374,11 +391,10 @@ dialog:has(#auth-form) { width: min(440px, calc(100% - 30px)); }
 .auth-switch button { padding: 5px 2px; border: 0; color: #a20047; font-weight: 650; text-decoration: underline; }
 .auth-contact { min-width: 0; margin: 0; padding: 10px 12px 12px; border: 1px solid var(--line); border-radius: 4px; }
 .auth-contact legend { padding-inline: 4px; font-weight: 650; }
-.auth-contact p, .auth-social small { color: var(--muted); font-size: 12px; }
+.auth-contact p { color: var(--muted); font-size: 12px; }
 .auth-contact .field { margin-top: 8px; }
-.auth-social { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); text-align: center; }
-.auth-social-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-block: 6px; }
-.auth-social button:disabled { cursor: default; }
+.messages time { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; }
+.recovery-code { display: block; margin-top: 10px; padding: 10px; background: var(--soft); user-select: all; overflow-wrap: anywhere; }
 .threads, .messages { display: grid; gap: 10px; }
 .thread-row { text-align: left; display: grid; padding: 10px; border: 1px solid var(--line); border-radius: 4px; }
 .thread-row:hover { background: var(--pink-pale); }
@@ -398,3 +414,4 @@ dialog:has(#auth-form) { width: min(440px, calc(100% - 30px)); }
   .tools .post-button { padding-inline: 7px; gap: 3px; }
   .zone-nav { gap: 6px; }
 }
+
