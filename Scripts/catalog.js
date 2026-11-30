@@ -2,33 +2,205 @@
 // Để chuỗi rỗng để hiển thị khung placeholder.
 const audiences = ['Nữ', 'Nam', 'Trẻ em', 'Em bé'];
 
-const categories = [
-  { id: 'khoac', name: 'Áo khoác', image: 'uq-cat-khoac.jpg' },
-  { id: 'thun', name: 'Áo thun & áo nỉ', image: 'uq-cat-thun.jpg' },
-  { id: 'fleece', name: 'Áo giả lông cừu', image: 'uq-cat-fleece.jpg' },
-  { id: 'len', name: 'Áo len & áo cardigan', image: 'uq-cat-len.jpg' },
-  { id: 'somi', name: 'Áo sơ mi & áo kiểu', image: 'uq-cat-somi.jpg' },
-  { id: 'polo', name: 'Áo polo', image: 'uq-pc018-trang.jpg' },
-  { id: 'quan', name: 'Quần', image: 'uq-cat-quan.jpg' },
-  { id: 'dam', name: 'Chân váy & đầm', image: 'uq-cat-dam.jpg' },
-  { id: 'lot', name: 'Đồ mặc trong & tất', image: 'uq-cat-lot.jpg' },
-  { id: 'nha', name: 'Đồ mặc nhà', image: 'uq-cat-nha.jpg' },
-  { id: 'phukien', name: 'Phụ kiện', image: 'uq-cat-phukien.png' },
-  { id: 'hoa-tiet', name: 'Áo thun in họa tiết', image: '' },
-  { id: 'mac-nha', name: 'Đồ mặc nhà & đồ lót', image: 'uq-cat-mac-nha.png' },
-  { id: 'giu-nhiet', name: 'Sản phẩm giữ nhiệt', image: '' },
-  { id: 'uv', name: 'Sản phẩm chống tia UV', image: 'uq-cat-uv.png' },
-  { id: 'dac-biet', name: 'Bộ sưu tập đặc biệt', image: '' },
-  { id: 'mua-dong', name: 'Sản phẩm thiết yếu mùa đông', image: 'uq-cat-mua-dong.png' },
-  { id: 'uu-dai', name: 'Khuyến mãi có hạn', image: '' },
-  { id: 'gia-moi', name: 'Giá mới', image: '' },
-  { id: 'sweat', name: 'Áo nỉ & hoodie', image: 'uq-cat-sweat.jpg' },
-  { id: 'sport', name: 'Đồ thể thao', image: '' },
-  { id: 'restock', name: 'Hàng về lại', image: '' },
-  { id: 'new', name: 'Hàng mới tuần này', image: '' },
-  { id: 'so-sinh', name: 'Đồ sơ sinh', image: '' },
-  { id: 'tap-di', name: 'Đồ bé tập đi', image: '' },
-];
+     "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },  "1": {
+    "khoac": "uq-cat-1-khoac.jpg",
+    "somi": "uq-cat-1-somi.jpg",
+    "polo": "uq-pc018-trang.jpg",
+    "thun": "uq-cat-1-thun.jpg",
+    "sweat": "uq-cat-sweat.jpg",
+    "fleece": "uq-cat-1-fleece.jpg",
+    "len": "uq-cat-1-len.jpg",
+    "quan": "uq-cat-1-quan.jpg",
+    "lot": "uq-cat-1-lot.png",
+    "phukien": "uq-cat-1-phukien.jpg"
+  },
 
 const audienceCategoryImages = {
   "1": {
@@ -117,18 +289,7 @@ const blackFriday = {
   endsAt: '2026-11-24T23:59:59+07:00',
 };
 
-const campaigns = [
-  { title: 'Áo len vải sợi mềm', description: 'Nhẹ nhàng và dễ phối trong những ngày chuyển mùa.', tag: 'Mới', for: [1], tone: 'sand', category: 'len', image: 'banner-ao-len-vai-soi-mem.png', mobileImage: '' },
-  { title: 'Áo khoác PUFFTECH', description: 'Dáng áo nhẹ, dễ phối cho ngày se lạnh.', tag: 'PUFFTECH', for: [1], tone: 'sand', category: 'khoac', product: 'pc016', video: 'banner-pufftech.mp4', image: '', mobileImage: '' },
-  { title: 'PucciCot | BST Thu/Đông', description: 'Khám phá cách phối lớp cho những ngày se lạnh.', tag: 'Bộ sưu tập mới', for: [1], tone: 'slate', category: 'mua-dong', centered: true, tiles: ['uq-pc001-be.jpg', 'uq-pc020-do.jpg', 'uq-pc016-tim.jpg'], image: '', mobileImage: '' },
-  { title: 'Áo Giữ Nhiệt Mặc Trong', description: 'Một lớp áo mềm mại cho ngày trời trở lạnh.', for: [1], tone: 'rose', category: 'giu-nhiet', tiles: ['uq-pc007-den.jpg', 'uq-pc015-xam.jpg', 'uq-pc003-navy.jpg'], image: '', mobileImage: '' },
-  { title: 'Bộ Sưu Tập Áo Khoác Casual', description: 'Thêm lớp, thêm lựa chọn cho trang phục hằng ngày.', for: [1], tone: 'moss', category: 'khoac', tiles: ['uq-pc001-be.jpg', 'uq-pc005-den.jpg', 'uq-pc016-tim.jpg'], image: '', mobileImage: '' },
-  { title: 'Áo Thun Vải Gân Cổ V', description: 'Phom dáng gọn gàng, dễ kết hợp cùng nhiều trang phục.', for: [0], tone: 'taupe', category: 'thun', tiles: ['uq-pc019-kem.jpg', 'uq-pc019-phan.jpg', 'uq-pc019-den.jpg'], image: '', mobileImage: '' },
-  { title: 'Áo Parka Chống Tia UV Bỏ Túi', description: 'Thiết kế gọn nhẹ để mang theo khi ra ngoài.', for: [1], tone: 'slate', category: 'uv', tiles: ['uq-pc005.jpg', 'uq-pc005-den.jpg'], image: '', mobileImage: '' },
-  { title: 'Gợi Ý Trang Phục Công Sở', description: 'Phối áo sơ mi và quần cho một ngày làm việc.', for: [0], tone: 'sand', category: 'somi', tiles: ['uq-pc006-trang.jpg', 'uq-pc004.jpg', 'uq-pc017-do.jpg'], image: '', mobileImage: '' },
-  { title: 'Bộ Sưu Tập Quần', description: 'Những dáng quần dễ mặc cho nhiều dịp.', for: [0], tone: 'moss', category: 'quan', tiles: ['uq-pc004.jpg', 'uq-pc024.jpg', 'uq-pc024-navy.jpg'], image: '', mobileImage: '' },
-  { title: 'Áo Len Dệt Kim Cổ V', description: 'Một lựa chọn dễ phối cho tủ đồ Thu/Đông.', for: [0], tone: 'rose', category: 'len', tiles: ['uq-pc002-hong.jpg', 'uq-pc002-kem.jpg', 'uq-pc002-than.jpg'], image: '', mobileImage: '' },
-];
+
 
 const babyFeature = {
   title: 'Áo nỉ Chú Sâu Háu Ăn',
