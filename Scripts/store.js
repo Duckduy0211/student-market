@@ -1243,26 +1243,7 @@ document.addEventListener('click', (event) => {
     if (page === 'wishlist') {
       main.innerHTML = wishlist();
       (main.querySelector('[data-fav]') ?? main).focus();
-    } else {
-      document.querySelectorAll(`[data-fav="${id}"]`).forEach((item) => item.setAttribute('aria-pressed', !saved));
     }
-    showStatus(saved ? 'Đã bỏ khỏi danh sách yêu thích.' : 'Đã lưu vào danh sách yêu thích.');
-  }
-
-  if (button.hasAttribute('data-remove')) {
-    cart.splice(Number(button.dataset.remove), 1);
-    write('cart', cart);
-    updateCounts();
-    main.innerHTML = cartPage();
-    (main.querySelector('[data-remove]') ?? main).focus();
-    showStatus('Đã xóa sản phẩm khỏi giỏ hàng.');
-  }
-
-   renderResults();
-  if (control.hasAttribute('data-qty')) control.value = cart[Number(control.dataset.qty)].qty;
-  if (control.name === 'color' && control.form?.dataset.form === 'add') {
-    const product = productById(control.form.dataset.id);
-    const color = colorFor(product, control.value);
     get('#color-name').textContent = color.name;
     get('#detail-image').innerHTML = media(colorImage(product, color), 'Ảnh sản phẩm', true);
   }
