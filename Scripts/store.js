@@ -504,10 +504,12 @@ function contact() {
     </aside>
   </div>`;
 }
+
 const templates = { index: home, shop, product: productDetail, cart: cartPage, checkout: checkoutPage, wishlist, blog, article, contact };
 const main = get('#main');
 const dialog = get('#dialog');
 let statusTimer;
+
 function showStatus(message) {
   clearTimeout(statusTimer);
   const status = get('#status');
@@ -515,15 +517,18 @@ function showStatus(message) {
   status.hidden = false;
   statusTimer = setTimeout(() => { status.hidden = true; }, 3300);
 }
+
 function openDialog(title, body) {
   dialog.innerHTML = `<div class="dialog-top"><h2 id="dialog-title">${escape(title)}</h2><form method="dialog"><button class="icon" aria-label="Đóng">${icons('close')}</button></form></div><div class="dialog-body">${body}</div>`;
   if (!dialog.open) dialog.showModal();
 }
+
 function cleanStorage() {
   favorites = Array.isArray(favorites) ? favorites.filter((id) => productById(id)) : [];
   cart = Array.isArray(cart) ? cart.filter((row) => row && productById(row.id) && storedSizes.has(row.size) && Number.isInteger(row.qty) && row.qty > 0 && row.qty <= 99) : [];
   cart = cart.map((row) => ({ ...row, color: colorFor(productById(row.id), row.color)?.id ?? '' }));
 }
+
 cleanStorage();
 renderHeader();
 renderFooter();
@@ -541,9 +546,11 @@ if (page === 'shop') renderResults();
 desktop.addEventListener('change', ({ matches }) => {
   document.querySelectorAll('.dept').forEach((menu) => { menu.open = matches; });
 });
+
 document.addEventListener('click', (event) => {
   const button = event.target.closest('button');
   if (!button) return;
+
   if (button.dataset.cardColor) {
     const entry = button.closest('[data-product]');
     const product = productById(entry.dataset.product);
@@ -557,6 +564,7 @@ document.addEventListener('click', (event) => {
       swatch.setAttribute('aria-pressed', swatch === button);
     });
   }
+
   if (button.dataset.fav) {
     const id = button.dataset.fav;
     const saved = favorites.includes(id);
@@ -571,6 +579,7 @@ document.addEventListener('click', (event) => {
     }
     showStatus(saved ? 'Đã bỏ khỏi danh sách yêu thích.' : 'Đã lưu vào danh sách yêu thích.');
   }
+
   if (button.hasAttribute('data-remove')) {
     cart.splice(Number(button.dataset.remove), 1);
     write('cart', cart);
@@ -579,6 +588,7 @@ document.addEventListener('click', (event) => {
     (main.querySelector('[data-remove]') ?? main).focus();
     showStatus('Đã xóa sản phẩm khỏi giỏ hàng.');
   }
+
   if (button.dataset.action === 'menu') {
     const links = mainNav.map(([id, label]) => {
       const href = id === 'index' ? homeUrl() : id === 'shop' ? shopUrl('', activeGroup) : id + '.html';
@@ -586,14 +596,17 @@ document.addEventListener('click', (event) => {
     });
     openDialog('Điều hướng', `<nav class="dialog-links">${links.join('')}${audiences.map((name, index) => `<a href="${shopUrl('', index)}">${name}</a>`).join('')}</nav>`);
   }
+
   if (button.dataset.action === 'account') {
     openDialog('Tài khoản', '<p>Trên bản mẫu, giỏ hàng và mục yêu thích được lưu trên trình duyệt.</p><div class="all"><a class="button outline" href="wishlist.html">Xem danh sách yêu thích</a></div>');
   }
+
   if (button.dataset.action === 'search') {
     openDialog('Tìm kiếm sản phẩm', searchForm());
     dialog.querySelector('input[type="search"]').focus();
   }
 });
+
 document.addEventListener('change', (event) => {
   const control = event.target;
   if (control.id === 'filter-price' || control.id === 'sort') renderResults();
@@ -605,6 +618,7 @@ document.addEventListener('change', (event) => {
     get('#detail-image').innerHTML = media(colorImage(product, color), 'Ảnh sản phẩm', true);
   }
 });
+
 document.addEventListener('input', (event) => {
   const control = event.target;
   if (!control.hasAttribute('data-qty') || !Number.isInteger(control.valueAsNumber)) return;
@@ -616,11 +630,13 @@ document.addEventListener('input', (event) => {
   get('#total').textContent = currency(cartTotal());
   updateCounts();
 });
+
 document.addEventListener('submit', (event) => {
   const form = event.target;
   const mode = form.dataset.form;
   if (!mode) return;
   event.preventDefault();
+
   if (mode === 'add') {
     const data = new FormData(form);
     const id = form.dataset.id;
@@ -636,6 +652,7 @@ document.addEventListener('submit', (event) => {
     updateCounts();
     showStatus('Đã thêm sản phẩm vào giỏ hàng.');
   }
+
   if (mode === 'order') {
     const orderCode = 'PC-' + Date.now().toString(36).toUpperCase();
     cart = [];
@@ -644,6 +661,7 @@ document.addEventListener('submit', (event) => {
     main.innerHTML = `${banner('Đã đặt hàng mẫu')}<div class="wrap">${empty('Mã đơn mẫu ' + orderCode + '. Cảm ơn bạn đã dùng thử PucciCot.')}</div>`;
     main.focus();
   }
+
   if (mode === 'contact' || mode === 'newsletter') {
     form.reset();
     showStatus(mode === 'contact' ? 'Đã hoàn tất gửi lời nhắn mẫu.' : 'Đã hoàn tất đăng ký nhận tin mẫu.');
