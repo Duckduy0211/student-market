@@ -117,18 +117,7 @@ const blackFriday = {
   endsAt: '2026-11-24T23:59:59+07:00',
 };
 
-const campaigns = [
-  { title: 'Áo len vải sợi mềm', description: 'Nhẹ nhàng và dễ phối trong những ngày chuyển mùa.', tag: 'Mới', for: [1], tone: 'sand', category: 'len', image: 'banner-ao-len-vai-soi-mem.png', mobileImage: '' },
-  { title: 'Áo khoác PUFFTECH', description: 'Dáng áo nhẹ, dễ phối cho ngày se lạnh.', tag: 'PUFFTECH', for: [1], tone: 'sand', category: 'khoac', product: 'pc016', video: 'banner-pufftech.mp4', image: '', mobileImage: '' },
-  { title: 'PucciCot | BST Thu/Đông', description: 'Khám phá cách phối lớp cho những ngày se lạnh.', tag: 'Bộ sưu tập mới', for: [1], tone: 'slate', category: 'mua-dong', centered: true, tiles: ['uq-pc001-be.jpg', 'uq-pc020-do.jpg', 'uq-pc016-tim.jpg'], image: '', mobileImage: '' },
-  { title: 'Áo Giữ Nhiệt Mặc Trong', description: 'Một lớp áo mềm mại cho ngày trời trở lạnh.', for: [1], tone: 'rose', category: 'giu-nhiet', tiles: ['uq-pc007-den.jpg', 'uq-pc015-xam.jpg', 'uq-pc003-navy.jpg'], image: '', mobileImage: '' },
-  { title: 'Bộ Sưu Tập Áo Khoác Casual', description: 'Thêm lớp, thêm lựa chọn cho trang phục hằng ngày.', for: [1], tone: 'moss', category: 'khoac', tiles: ['uq-pc001-be.jpg', 'uq-pc005-den.jpg', 'uq-pc016-tim.jpg'], image: '', mobileImage: '' },
-  { title: 'Áo Thun Vải Gân Cổ V', description: 'Phom dáng gọn gàng, dễ kết hợp cùng nhiều trang phục.', for: [0], tone: 'taupe', category: 'thun', tiles: ['uq-pc019-kem.jpg', 'uq-pc019-phan.jpg', 'uq-pc019-den.jpg'], image: '', mobileImage: '' },
-  { title: 'Áo Parka Chống Tia UV Bỏ Túi', description: 'Thiết kế gọn nhẹ để mang theo khi ra ngoài.', for: [1], tone: 'slate', category: 'uv', tiles: ['uq-pc005.jpg', 'uq-pc005-den.jpg'], image: '', mobileImage: '' },
-  { title: 'Gợi Ý Trang Phục Công Sở', description: 'Phối áo sơ mi và quần cho một ngày làm việc.', for: [0], tone: 'sand', category: 'somi', tiles: ['uq-pc006-trang.jpg', 'uq-pc004.jpg', 'uq-pc017-do.jpg'], image: '', mobileImage: '' },
-  { title: 'Bộ Sưu Tập Quần', description: 'Những dáng quần dễ mặc cho nhiều dịp.', for: [0], tone: 'moss', category: 'quan', tiles: ['uq-pc004.jpg', 'uq-pc024.jpg', 'uq-pc024-navy.jpg'], image: '', mobileImage: '' },
-  { title: 'Áo Len Dệt Kim Cổ V', description: 'Một lựa chọn dễ phối cho tủ đồ Thu/Đông.', for: [0], tone: 'rose', category: 'len', tiles: ['uq-pc002-hong.jpg', 'uq-pc002-kem.jpg', 'uq-pc002-than.jpg'], image: '', mobileImage: '' },
-];
+
 
 const babyFeature = {
   title: 'Áo nỉ Chú Sâu Háu Ăn',
