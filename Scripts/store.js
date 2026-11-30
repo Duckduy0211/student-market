@@ -1258,27 +1258,7 @@ document.addEventListener('click', (event) => {
     showStatus('Đã xóa sản phẩm khỏi giỏ hàng.');
   }
 
-  if (button.dataset.action === 'menu') {
-    const links = mainNav.map(([id, label]) => {
-      const href = id === 'index' ? homeUrl() : id === 'shop' ? shopUrl('', activeGroup) : id + '.html';
-      return `<a href="${href}">${label}</a>`;
-    });
-    openDialog('Điều hướng', `<nav class="dialog-links">${links.join('')}${audiences.map((name, index) => `<a href="${shopUrl('', index)}">${name}</a>`).join('')}</nav>`);
-  }
-
-  if (button.dataset.action === 'account') {
-    openDialog('Tài khoản', '<p>Trên bản mẫu, giỏ hàng và mục yêu thích được lưu trên trình duyệt.</p><div class="all"><a class="button outline" href="wishlist.html">Xem danh sách yêu thích</a></div>');
-  }
-
-  if (button.dataset.action === 'search') {
-    openDialog('Tìm kiếm sản phẩm', searchForm());
-    dialog.querySelector('input[type="search"]').focus();
-  }
-});
-
-document.addEventListener('change', (event) => {
-  const control = event.target;
-  if (control.id === 'filter-price' || control.id === 'sort') renderResults();
+   renderResults();
   if (control.hasAttribute('data-qty')) control.value = cart[Number(control.dataset.qty)].qty;
   if (control.name === 'color' && control.form?.dataset.form === 'add') {
     const product = productById(control.form.dataset.id);
