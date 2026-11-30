@@ -281,7 +281,6 @@ dialog::backdrop { background: #1c211b88; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
-
 .market-hero {
   position: relative;
   isolation: isolate;
@@ -399,4 +398,3 @@ dialog:has(#auth-form) { width: min(440px, calc(100% - 30px)); }
   .tools .post-button { padding-inline: 7px; gap: 3px; }
   .zone-nav { gap: 6px; }
 }
-
