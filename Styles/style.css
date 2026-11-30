@@ -1,18 +1,4 @@
-:root {
-  --pink: #ff7597;
-  --pink-hover: #ff527b;
-  --pink-light: #fff0f5;
-  --pink-dark: #d81b60;
-  --red: var(--pink);
-  --ink: #191919;
-  --muted: #626262;
-  --line: #e3e3e3;
-  --surface: #f6f6f6;
-  --paper: #fff;
-  --gutter: clamp(16px, 3.5vw, 48px);
-  --width: 1280px;
-  color: var(--ink);
-  font: 16px/1.5 Inter, "Segoe UI", Arial, sans-serif;
+
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); }
